@@ -40,12 +40,12 @@
             <a href="seasons/2027-en.html" class="season-card-link">
                 <div class="season-card">
                     <div class="season-card-image">
-                        <img src="images/robots/2027-robot-main.png" alt="2027 Ri3D Robot">
+                        <img src="images/robots/2027-robot-main.png" alt="2027 Robot">
                         <img src="images/logos/2027-logo.png" alt="2027 Season Logo" class="season-logo logo-2027">
                     </div>
                     <div class="season-card-info">
-                        <h3>2026-2027 Ri3D</h3>
-                        <p class="robot-name">TBD</p>
+                        <h3>2026-2027</h3>
+                        <p class="robot-name">VESPA</p>
                     </div>
                 </div>
             </a>
@@ -282,7 +282,14 @@
             transform: scale(1.05);
         }
 
-        /* Robot image size and position adjustments for 2020-2026 seasons */
+        /* Robot image size and position adjustments for 2020-2027 seasons */
+        a[href="seasons/2027-en.html"] .season-card-image img[src*="2027-robot"] {
+            transform: scale(0.66) translate(0, 55px);
+        }
+        a[href="seasons/2027-en.html"]:hover .season-card-image img[src*="2027-robot"] {
+            transform: scale(0.693) translate(0, 55px);
+        }
+
         a[href="seasons/2026-en.html"] .season-card-image img[src*="2026-robot"] {
             transform: scale(1.1) translate(0, 10px);
         }

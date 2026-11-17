@@ -36,16 +36,16 @@
 
         <!-- Season Overview Grid - 10 Seasons -->
         <div class="season-overview">
-            <!-- 2026-2027 Season Ri3D -->
+            <!-- 2026-2027 Season -->
             <a href="seasons/2027.html" class="season-card-link">
                 <div class="season-card">
                     <div class="season-card-image">
-                        <img src="images/robots/2027-robot-main.png" alt="2027 Ri3D机器人">
+                        <img src="images/robots/2027-robot-main.png" alt="2027机器人">
                         <img src="images/logos/2027-logo.png" alt="2027赛季LOGO" class="season-logo logo-2027">
                     </div>
                     <div class="season-card-info">
-                        <h3>2026-2027 Ri3D</h3>
-                        <p class="robot-name">TBD</p>
+                        <h3>2026-2027</h3>
+                        <p class="robot-name">VESPA</p>
                     </div>
                 </div>
             </a>
@@ -282,7 +282,14 @@
             transform: scale(1.05);
         }
 
-        /* 2020-2026 机器人图片尺寸和位置调整 */
+        /* 2020-2027 机器人图片尺寸和位置调整 */
+        a[href="seasons/2027.html"] .season-card-image img[src*="2027-robot"] {
+            transform: scale(0.66) translate(0, 55px);
+        }
+        a[href="seasons/2027.html"]:hover .season-card-image img[src*="2027-robot"] {
+            transform: scale(0.693) translate(0, 55px);
+        }
+
         a[href="seasons/2026.html"] .season-card-image img[src*="2026-robot"] {
             transform: scale(1.1) translate(0, 10px);
         }
